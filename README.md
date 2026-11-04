@@ -15,6 +15,8 @@
 
 # humanoid-rl-deploy-ros2
 
+> **Part of the Oli humanoid open-source ecosystem.** Where to start and the other Oli repositories: [Oli quick start](https://github.com/limxdynamics/limxdynamics/blob/main/doc/quickstart.md#oli).
+
 Deploy reinforcement-learning policies on the LimX humanoid with ROS 2 and
 `ros2_control`: the same build runs in the MuJoCo simulator and on the real
 robot, and the remote controller switches between standing and the policy.

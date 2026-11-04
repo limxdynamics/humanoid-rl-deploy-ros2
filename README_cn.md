@@ -15,6 +15,8 @@
 
 # humanoid-rl-deploy-ros2
 
+> **Oli 人形机器人开源生态的一部分。** 上手路线和其他 Oli 仓库：[Oli 快速上手](https://github.com/limxdynamics/limxdynamics/blob/main/doc/quickstart_cn.md#oli)。
+
 用 ROS 2 和 `ros2_control` 把强化学习策略部署到 LimX 人形机器人上：同一份编译产物既能在
 MuJoCo 仿真里跑，也能在真机上跑，用遥控器在站立和策略之间切换。
 
